@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.code-workspace
+
+# Large/generated artifacts
+models/*.joblib
+models/*.pkl
+outputs/*.csv
+outputs/*.json
+outputs/*.png
+
+# Kaggle/raw data files can be added manually if allowed
+# data/raw/train.csv
+# data/raw/test.csv
+# data/raw/sample_submission.csv
